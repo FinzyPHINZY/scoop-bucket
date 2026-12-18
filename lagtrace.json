@@ -1,19 +1,19 @@
 {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/FinzyPHINZY/lagtrace/releases/download/v1.1.0/lagtrace_1.1.0_windows_amd64.zip",
+            "url": "https://github.com/FinzyPHINZY/lagtrace/releases/download/v1.1.1/lagtrace_1.1.1_windows_amd64.zip",
             "bin": [
                 "lagtrace.exe"
             ],
-            "hash": "d842784c5b5c59ae535f056b8d582881b86d2380d99eaaaf7542bb8c49b23aa8"
+            "hash": "eb131d51f84f67f5e85676df17c22c818e8636e2c61005de2a4a2b02603343cb"
         },
         "arm64": {
-            "url": "https://github.com/FinzyPHINZY/lagtrace/releases/download/v1.1.0/lagtrace_1.1.0_windows_arm64.zip",
+            "url": "https://github.com/FinzyPHINZY/lagtrace/releases/download/v1.1.1/lagtrace_1.1.1_windows_arm64.zip",
             "bin": [
                 "lagtrace.exe"
             ],
-            "hash": "45e511d642ee85524f5c4615a2577d552e8e5e5425f472a50fea068455f002e7"
+            "hash": "52bd896ea8dd6f4187b4d968a1954e123c7cb30719a07b5c03b9b45d873b4055"
         }
     },
     "homepage": "https://github.com/FinzyPHINZY/lagtrace",
